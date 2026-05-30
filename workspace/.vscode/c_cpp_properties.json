@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "RV1126-ARM64",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [],
+            "compilerPath": "/home/zhao/my-work/RV1126b/rv1126b_linux6.1_release_v1.1.0_20250920_sync20251107/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/aarch64-none-linux-gnu-gcc",
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "linux-gcc-arm64"
+        }
+    ],
+    "version": 4
+}
